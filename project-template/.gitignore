@@ -1,0 +1,56 @@
+# --- Raw data never goes in the repo (see data/raw/README.md) ---
+data/raw/*
+!data/raw/README.md
+
+# --- Local raw data path, set once per machine (see code/README.md) ---
+paths_local.*
+
+# --- Credentials and secrets ---
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+*token*.json
+.Renviron
+secrets/
+
+# --- Common identifiable-data exports that should not land here by accident ---
+*.sav
+*.zsav
+*_PII*
+*_pii*
+*identifiable*
+
+# --- R ---
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# --- Stata ---
+*.smcl
+*.stswp
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- LaTeX build files (if any .tex is compiled locally) ---
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# --- OS and editor files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
